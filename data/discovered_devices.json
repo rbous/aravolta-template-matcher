@@ -1,0 +1,44 @@
+[
+  {
+    "id": "server-01",
+    "hostname": "dc1-rack3-srv01",
+    "snmp": {
+      "sysDescr": "Dell EMC iDRAC Service Module / PowerEdge R740, Firmware 7.10.00"
+    },
+    "redfish": {
+      "manufacturer": "Dell",
+      "model": "PowerEdge R740"
+    }
+  },
+  {
+    "id": "switch-01",
+    "hostname": "dc1-leaf01",
+    "snmp": {
+      "sysDescr": "Cisco NX-OS(tm) Nexus9000 C93180YC-FX, Version 10.2(3)"
+    }
+  },
+  {
+    "id": "pdu-01",
+    "hostname": "dc1-rack3-pduA",
+    "snmp": {
+      "sysDescr": "Raritan PX3-5466V Intelligent Rack PDU"
+    }
+  },
+  {
+    "id": "ups-01",
+    "hostname": "dc1-upsA",
+    "snmp": {
+      "sysDescr": "APC Smart-UPS 3000 Firmware 15.0"
+    },
+    "vendor": "APC",
+    "model": "Smart-UPS 3000"
+  },
+  {
+    "id": "mystery-01",
+    "hostname": "dc1-unknown-01",
+    "snmp": {
+      "sysDescr": "OEM Device X rev 3.1"
+    }
+  }
+]
+
