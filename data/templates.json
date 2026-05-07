@@ -1,0 +1,27 @@
+[
+  {
+    "id": "server/dell/poweredge-r740",
+    "display_name": "Dell PowerEdge R740 (Redfish/IPMI)",
+    "vendor": "Dell",
+    "model_pattern": "R740"
+  },
+  {
+    "id": "network/cisco/nexus-93180",
+    "display_name": "Cisco Nexus 93180YC (SNMP)",
+    "vendor": "Cisco",
+    "model_pattern": "93180"
+  },
+  {
+    "id": "pdu/raritan/px3",
+    "display_name": "Raritan PX3 PDU (SNMP)",
+    "vendor": "Raritan",
+    "model_pattern": "PX3"
+  },
+  {
+    "id": "ups/apc/smart-ups",
+    "display_name": "APC Smart-UPS (SNMP)",
+    "vendor": "APC",
+    "model_pattern": "Smart-UPS|SMT|SMX"
+  }
+]
+
